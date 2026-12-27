@@ -1,1 +1,23 @@
-{"title":"Inverse hyperfine spectroscopy of promethium","description":"We recover ground hyperfine energies from unlabeled optical spectra, prove sharp stability bounds and compare the Mainz measurements for five promethium isotopes.","upload_type":"publication","publication_type":"preprint","creators":[{"name":"Banica, Teodor","affiliation":"CY Cergy Paris Université","orcid":"0000-0003-4680-0364"},{"name":"ChatGPT 6.3"}]}
+{
+  "title": "Inverse hyperfine spectroscopy of promethium",
+  "description": "<p>Two optical transitions of promethium, at 452 and 468 nm, start from the same electronic level. Can we recover its hyperfine energies when the lines in each spectrum have lost their labels? We show how to read the ground level spacings from the two lists of frequencies. We determine how many lines can be lost and how far the frequencies can move before the reconstruction becomes ambiguous.</p><p>We compare the spectra fitted at Mainz for five isotopes of promethium. Only for promethium-144 can a change of labels bring the two fits into closer agreement. We determine which quadrupole ratios allow this improvement and compute the exact stability radii for the nominal spectra of promethium-147.</p><p>This record contains the paper, the data used in the calculations and the programs in Python and C++. ChatGPT 6.3 assisted with the mathematical analysis, writing and code. Claude reviewed the manuscript and supplied independent calculations and examples.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Banica, Teodor",
+      "affiliation": "CY Cergy Paris Université",
+      "orcid": "0000-0003-4680-0364"
+    }
+  ],
+  "keywords": [
+    "promethium",
+    "hyperfine structure",
+    "laser spectroscopy",
+    "inverse problems",
+    "spectral reconstruction",
+    "isotope shifts",
+    "quadrupole interaction",
+    "Voigt profiles"
+  ]
+}
